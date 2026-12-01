@@ -1,0 +1,203 @@
+{
+  "info": {
+    "name": "Usos de IA",
+    "schema": "https://getpostman.com"
+  },
+  "item": [
+    {
+      "name": "Usuarios",
+      "item": [
+        {
+          "name": "Login",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"maria.oliveira@email.com\",\n  \"senha\": \"senha123\"\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/login",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["login"]
+            }
+          }
+        },
+        {
+          "name": "Cadastrar Usuario",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nome\": \"Maria Oliveira\",\n  \"email\": \"maria.oliveira@email.com\",\n  \"senha\": \"senha123\"\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/usuarios",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["usuarios"]
+            }
+          }
+        },
+        {
+          "name": "Listar Usuarios",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/usuarios",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["usuarios"]
+            }
+          }
+        },
+        {
+          "name": "Atualizar Usuario",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nome\": \"Maria Oliveira Silva\",\n  \"email\": \"maria.silva@email.com\",\n  \"senha\": \"novaSenha123\"\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/usuarios/1",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["usuarios", "1"]
+            }
+          }
+        },
+        {
+          "name": "Excluir Usuario",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/usuarios/1",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["usuarios", "1"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Uso IA",
+      "item": [
+        {
+          "name": "Cadastrar Uso IA",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"usuarioId\": 1,\n  \"sistema\": \"ChatGPT\",\n  \"tipo\": \"Generativa\",\n  \"finalidade\": \"Atendimento ao cliente e triagem\",\n  \"tecnologia\": \"LLM\",\n  \"nivelRisco\": \"Medio\",\n  \"revisaoHumana\": true\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/usoia",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["usoia"]
+            }
+          }
+        },
+        {
+          "name": "Listar Uso IA",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/usoia",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["usoia"]
+            }
+          }
+        },
+        {
+          "name": "Atualizar Uso IA",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"usuarioId\": 1,\n  \"sistema\": \"ChatGPT-4\",\n  \"tipo\": \"Generativa\",\n  \"finalidade\": \"Análise de documentos internos\",\n  \"tecnologia\": \"LLM\",\n  \"nivelRisco\": \"Alto\",\n  \"revisaoHumana\": true\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/usoia/1",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["usoia", "1"]
+            }
+          }
+        },
+        {
+          "name": "Excluir Uso IA",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/usoia/1",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["usoia", "1"]
+            }
+          }
+        },
+        {
+          "name": "Resumo por Nivel de Risco",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/usoia/resumo",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["usoia", "resumo"]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
