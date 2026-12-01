@@ -31,4 +31,16 @@ API REST para gerenciamento e monitoramento do uso de Inteligência Artificial n
 * **Uso de IA:** `POST /usoia`, `GET /usoia`, `PUT /usoia/:id`, `DELETE /usoia/:id`, `GET /usoia/resumo`
 
 ## Prints dos Testes
-Organize os prints das requisições (Usuários, Login, Uso de IA e Resumo por Risco) na pasta `/docs` referenciada no arquivo.
+### Usuarios (login, cadastrar, listar, atualizar, excluir
+![login](./docs/login_usuario.jpg)
+![cadatsrar](./docs/cadastrar_usuario.jpg)
+![listar](./docs/listar_usuario.jpg)
+![atualizar](./docs/atualizar_usuario.jpg)
+![excluir](./docs/excluir_usuario.jpg)
+
+### Usos (cadastrar, listar, atualizar, excluir, resumo)
+![cadastrar](./docs/cadstrar_uso.jpg)
+![listar](./docs/listar_uso.jpg)
+![atualizar](./docs/atualizar_uso.jpg)
+![excluir](./docs/excluir_uso.jpg)
+![resumo](./docs/resumo_uso.jpg)
