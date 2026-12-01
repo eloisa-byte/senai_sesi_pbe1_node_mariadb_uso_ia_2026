@@ -31,7 +31,7 @@ API REST para gerenciamento e monitoramento do uso de Inteligência Artificial n
 * **Uso de IA:** `POST /usoia`, `GET /usoia`, `PUT /usoia/:id`, `DELETE /usoia/:id`, `GET /usoia/resumo`
 
 ## Prints dos Testes
-### Usuarios (login, cadastrar, listar, atualizar, excluir
+### Usuarios (login, cadastrar, listar, atualizar, excluir)
 ![login](./docs/login_usuario.jpg)
 ![cadatsrar](./docs/cadastrar_usuario.jpg)
 ![listar](./docs/listar_usuario.jpg)
