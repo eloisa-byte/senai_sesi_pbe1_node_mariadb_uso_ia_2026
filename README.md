@@ -39,8 +39,8 @@ API REST para gerenciamento e monitoramento do uso de Inteligência Artificial n
 ![excluir](./docs/excluir_usuario.jpg)
 
 ### Usos (cadastrar, listar, atualizar, excluir, resumo)
-![cadastrar](./docs/cadstrar_uso.jpg)
+![cadastrar](./docs/cadastrar_uso.jpg)
 ![listar](./docs/listar_uso.jpg)
 ![atualizar](./docs/atualizar_uso.jpg)
 ![excluir](./docs/excluir_uso.jpg)
-![resumo](./docs/resumo_uso.jpg)
+![resumo](./docs/resumo.jpg)
